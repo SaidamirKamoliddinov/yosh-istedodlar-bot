@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+bot_data.db
+bot.log
+edge_prof/
